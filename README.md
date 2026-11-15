@@ -32,7 +32,7 @@
 ## 🎯 Project
 
 #### 2026
-- <a href="https://github.com/gyurili/2026-TWWIM-Project">[한이음] IMU 센서 기반 러닝 자세 분석 & AI 코칭 서비스</a> | **FastAPI, scikit-learn, RAG, AWS, Docker** | **🏆덕성 창업아이템경진대회 최우수상**
+- <a href="https://github.com/gyurili/2026-TTWIM-Project">[한이음] IMU 센서 기반 러닝 자세 분석 & AI 코칭 서비스</a> | **FastAPI, scikit-learn, RAG, AWS, Docker** | **🏆덕성 창업아이템경진대회 최우수상**
 
 #### 2025
 - <a href="https://github.com/gyurili/2025-ORAN-Opensource">[O-RAN 오픈소스] LLM Agent로 Feature Group, Model Registration 자동화</a> | **DSPy, Gemini, Flask**
