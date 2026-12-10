@@ -3,13 +3,6 @@
 ![header](https://capsule-render.vercel.app/api?type=wave&color=0:43cea2,100:185a9d&height=300&section=header&text=gyurili&fontSize=60&fontColor=FFFFFF)
 
 <br>
-
-👋 Welcome to my GitHub profile!
-
-<br>
-
-[<img src="https://img.shields.io/badge/Velog-20C997?style=flat-square"/>](https://velog.io/@gyurili/posts)
-[<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"/>](https://www.linkedin.com/in/parkgyuri1201)
 <br><br>
 <br><br><br>
 
